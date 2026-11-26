@@ -52,3 +52,4 @@ Everything at once, with the generators: [tetofeed](https://github.com/sheepy133
 
 - By sheepy1335, customised from [Bloodfeed Icons](https://github.com/numbpill3d/bloodfeed-icons) by numbpill3d. GPL-3.0-or-later.
 - Folder artwork recoloured from Tela circle icon theme by Vince Liuice (GPL-3.0).
+- Mini teto icons (/extras/icons/Tetofeed/scalable/apps) are from [Pinterest](https://www.pinterest.com/haguepvlslola/art-styles-i-find-nice/)
