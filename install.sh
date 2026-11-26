@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
+<<<<<<< HEAD
 # Tetofeed — Icons — install
+=======
+# Tetofeed — Icons — install.  ./install.sh
+>>>>>>> origin/main
 set -euo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 DST=${XDG_DATA_HOME:-$HOME/.local/share}/icons/Tetofeed
